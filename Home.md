@@ -38,10 +38,10 @@ mvn spring-boot:run
 * User Profiles: Each user can maintain their own portfolio and investment strategies.
 
 # Roadmap
- Implement user authentication and authorization.
- Add features for historical data analysis.
- Enhance UI for better user experience.
- Optimize performance for large portfolios.
+*  Implement user authentication and authorization.
+*  Add features for historical data analysis.
+*  Enhance UI for better user experience.
+*  Optimize performance for large portfolios.
 
 # Usage
 After starting the application, navigate to http://localhost:8080 to access the application. You can create an account, log in, and start adding stocks and cryptocurrencies to your portfolio.
