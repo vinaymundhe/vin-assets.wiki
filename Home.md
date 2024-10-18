@@ -1,7 +1,5 @@
 Welcome to the vin-assets wiki!
 
-Wikis provide a place in your repository to lay out the roadmap of your project, show the current status, and document software better, together.
-
 Table of Contents
 
 * [Project Overview](https://github.com/vinaymundhe/vin-assets/wiki#project-overview)
