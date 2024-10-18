@@ -11,7 +11,7 @@ Table of Contents
 * [License](https://github.com/vinaymundhe/vin-assets/wiki#license)
 
 # Project Overview
-Vin Assets is a stock and crypto portfolio management application designed to help users track their investments efficiently. The application provides real-time updates on stock prices and market trends, enabling users to make informed investment decisions.
+VinAssets is an investment portfolio application that allows users to have a combined portfolio of stocks and cryptos. It is designed to help users track their investments efficiently and provides real-time updates on stock prices and crypto market trends, enabling users to make informed investment decisions.
 
 # Getting Started
 Prerequisites:
