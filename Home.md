@@ -4,13 +4,13 @@ Wikis provide a place in your repository to lay out the roadmap of your project,
 
 Table of Contents
 
-[Project Overview](https://github.com/vinaymundhe/vin-assets/wiki/_new#project-overview)
-[Getting Started](https://github.com/vinaymundhe/vin-assets/wiki/_new#getting-started)
-[Features](https://github.com/vinaymundhe/vin-assets/wiki/_new#features)
-[Roadmap](https://github.com/vinaymundhe/vin-assets/wiki/_new#roadmap)
-[Usage](https://github.com/vinaymundhe/vin-assets/wiki/_new#usage)
-[Contributing](https://github.com/vinaymundhe/vin-assets/wiki/_new#contributing)
-[License](https://github.com/vinaymundhe/vin-assets/wiki/_new#license)
+* [Project Overview](https://github.com/vinaymundhe/vin-assets/wiki#project-overview)
+* [Getting Started](https://github.com/vinaymundhe/vin-assets/wiki#getting-started)
+* [Features](https://github.com/vinaymundhe/vin-assets/wiki#features)
+* [Roadmap](https://github.com/vinaymundhe/vin-assets/wiki#roadmap)
+* [Usage](https://github.com/vinaymundhe/vin-assets/wiki#usage)
+* [Contributing](https://github.com/vinaymundhe/vin-assets/wiki#contributing)
+* [License](https://github.com/vinaymundhe/vin-assets/wiki#license)
 
 # Project Overview
 Vin Assets is a stock and crypto portfolio management application designed to help users track their investments efficiently. The application provides real-time updates on stock prices and market trends, enabling users to make informed investment decisions.
